@@ -1,2 +1,2 @@
-# yfiles-svelte-tutorial
-A step-by-step guide for Svelte developers who want to build interactive graph applications with yFiles for HTML.
+# yFiles for HTML + Svelte Tutorial
+Coming soon!
