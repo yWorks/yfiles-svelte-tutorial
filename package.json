@@ -1,0 +1,21 @@
+{
+  "name": "yfiles-svelte-tutorial",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@yfiles/yfiles": "31.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "prettier-plugin-svelte": "^3.5.1"
+  },
+  "workspaces": [
+    "01-setup",
+    "02-first-graph",
+    "03-graph-builder",
+    "04-styles-and-interaction",
+    "05-layout-worker"
+  ]
+}
